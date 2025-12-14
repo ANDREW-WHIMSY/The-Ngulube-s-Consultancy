@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ngulube's Tax consultancy</title>
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <script>
+       (function(){
+          // Initialize EmailJS with your Public Key
+          emailjs.init("5G4U4y3fHZ-JRKNcE");
+       })();
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header>
+    <div class="header-container">
+        <div class="logo">
+            <h1>The Ngulube's Tax Consultancy</h1>
+            <p>ZRA & PACRA Support Services</p>
+        </div>
+
+        <div class="menu-icon" onclick="toggleMenu()">
+            <i class="fas fa-ellipsis-v"></i>
+        </div>
+
+        <nav id="nav-menu">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+   <section id="about" class="about-section">
+    <div class="about-container">
+        <div class="about-text">
+            <h2>About Us</h2>
+            <p>
+                We are a team of dedicated business support agents committed to helping individuals
+                and businesses handle government and statutory services with ease and confidence.
+            </p>
+
+            <p>
+                Our role is to simplify processes related to ZRA, PACRA, Smart Invoice registration,
+                TPIN services, business registration, compliance support, and many other essential
+                requirements. We understand that these procedures can be confusing, time-consuming,
+                and stressful — that’s where we come in.
+            </p>
+
+            <p>
+                With practical experience and up-to-date knowledge, we guide our clients step-by-step,
+                ensuring accuracy, compliance, and peace of mind. Whether you are starting a business,
+                correcting records, or staying compliant, we provide reliable, fast, and affordable
+                assistance.
+            </p>
+
+            <p>
+                Our mission is to bridge the gap between the public and statutory institutions by
+                offering trusted agent support that saves time and helps people focus on what truly
+                matters — growing their businesses and achieving their goals.
+            </p>
+        </div>
+
+        <div class="about-image">
+          <img src="project-image.jpg" alt="Tax Consultant Photo" style="max-width:300px;">
+
+
+        </div>
+    </div>
+</section>
+
+
+
+   <section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services-grid">
+        <div class="service-card">
+            <i class="fas fa-file-invoice-dollar"></i>
+            <h3>Tax Clearance</h3>
+            <p>Fast and reliable tax clearance assistance from ZRA.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fas fa-receipt"></i>
+            <h3>Smart Invoice</h3>
+            <p>Setup and support for ZRA Smart Invoice systems.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fas fa-building"></i>
+            <h3>PACRA Registration</h3>
+            <p>Business name and company registration with PACRA.</p>
+        </div>
+
+        <div class="service-card">
+            <i class="fas fa-balance-scale"></i>
+            <h3>Tax Compliance</h3>
+            <p>Returns filing, compliance, and advisory services.</p>
+        </div>
+    </div>
+</section>
+
+
+    <!-- REQUEST HELP FORM -->
+    <section>
+        <h2>Request Help</h2>
+        <form id="helpForm">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="service">Service Needed:</label><br>
+            <select id="service" name="service" required>
+                <option value="">--Select a Service--</option>
+                <option value="tpin">TPIN Registration & Updates</option>
+                <option value="taxClearance">Tax Clearance Assistance</option>
+                <option value="smartInvoice">ZRA Smart Invoice Setup</option>
+                <option value="pacra">PACRA Business Registration</option>
+            </select><br><br>
+
+            <label for="message">Additional Details:</label><br>
+            <textarea id="message" name="message" rows="4"></textarea><br><br>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </section>
+
+    <!-- JS SCRIPT -->
+     <!-- WhatsApp Floating Button -->
+<a href="https://wa.me/260771909315" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i> WhatsApp Us
+</a>
+
+
+<footer>
+    <p>&copy; 2025 Ngulube Tax Consultancy. All Rights Reserved.</p>
+    <p>Professional ZRA & PACRA Tax Consultant</p>
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
